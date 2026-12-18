@@ -1,4 +1,3 @@
-[Download Muzitron v1.0.0 for MPC](https://github.com/WesHowe51/MuzitronMPC/raw/main/Muzitron-v1.0.0-MPC.zip)`
 # Muzitron for MPC — v1.0
 
 A lead instrument for Akai MPC standalone, inspired by the Max Crook "Musitron" / Clavioline sound of "Runaway" (1961). It needs MPC OS 3.10.1 or later (made for 3.11).
