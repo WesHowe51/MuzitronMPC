@@ -1,3 +1,4 @@
+[Muzitron v1.0 UI](Muzitron-v1.0-4screens-1920x1080.jpg)`
 
 # Muzitron for MPC — v1.0
 
