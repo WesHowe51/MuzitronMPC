@@ -1,0 +1,29 @@
+show FRESH-LOAD
+note 69 100 100
+cc 1 0
+cc 76 0
+cc 74 0
+cc 91 0
+note 69 100 50
+show AFTER-ALL-CC-AT-0
+cc 1 64
+cc 76 100
+cc 74 127
+cc 91 32
+show AFTER-CC1-64-CC76-100-CC74-127-CC91-32
+cc 11 20
+cc 11 127
+note 72 100 50
+show AFTER-CC11
+set 19 1
+cc 1 20
+show CC1-WHEEL-SET-TO-VibDepth-ONLY
+set 19 0
+set 20 0
+set 21 0
+set 22 0
+cc 1 100
+cc 76 10
+cc 74 10
+cc 91 100
+show ALL-CC-SWITCHES-OFF

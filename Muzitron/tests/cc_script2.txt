@@ -1,0 +1,9 @@
+note 69 100 60
+set 19 0.5
+cc 1 20
+show CC1-WHEEL=Vib-Depth-only,-CC1=20
+cc 1 127
+cc 74 127
+cc 91 127
+cc 76 0
+show EXTREMES-THEN-1000-LOAD-CYCLES

@@ -1,0 +1,38 @@
+# Polyphonic Off (default): mono, glide 500 ms: G4 after C4 glides
+set 7 1.0
+run 2
+on 60
+run 170
+mark M-G4
+on 67
+run 400
+alloff
+run 300
+# Polyphonic On: same notes, G4 must start immediately (no glide), C4 keeps sounding
+set 23 1
+run 2
+on 60
+run 170
+mark P-G4
+on 67
+run 400
+off 60
+off 67
+run 300
+# 9 notes with 8 voices: oldest (48) stolen
+on 48
+on 52
+on 55
+on 59
+on 62
+on 65
+on 69
+on 72
+run 100
+mark P-steal
+on 74
+run 300
+mark P-alloff
+alloff
+run 400
+mark P-end

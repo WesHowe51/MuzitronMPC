@@ -1,0 +1,252 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "name": "TONE",
+      "controls": [
+        {
+          "param": "Pulse Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Octave",
+          "widget": "knob"
+        },
+        {
+          "param": "Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Tube Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Speaker",
+          "widget": "knob"
+        },
+        {
+          "param": "Output",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Reset TONE",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "VIBRATO",
+      "controls": [
+        {
+          "param": "Vib Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Shape",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Delay",
+          "widget": "knob"
+        },
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        {
+          "param": "Swell CC11",
+          "widget": "knob"
+        },
+        {
+          "param": "Bend Range",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Reset VIBRATO",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "ECHO",
+      "controls": [
+        {
+          "param": "Echo Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Echo Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "Echo Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Output",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Reset ECHO",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "MIDI",
+      "controls": [
+        {
+          "param": "CC1 Wheel",
+          "widget": "knob"
+        },
+        {
+          "param": "CC76",
+          "widget": "switch"
+        },
+        {
+          "param": "CC74",
+          "widget": "switch"
+        },
+        {
+          "param": "CC91",
+          "widget": "switch"
+        },
+        {
+          "param": "Polyphonic",
+          "widget": "switch"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Reset MIDI",
+          "widget": "switch"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e",
+    "accent": "ffd31145",
+    "text": "ffffffff",
+    "muted": "ffa0a0a4"
+  }
+}

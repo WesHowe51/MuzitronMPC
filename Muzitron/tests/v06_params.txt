@@ -1,0 +1,76 @@
+params DEFAULTS
+expect 4 5.6 x
+expect 17 0 Sine
+expect 19 2 Depth+Rate
+expect 20 1 On
+expect 21 1 On
+expect 22 1 On
+expect 23 0 Off
+# Vib Shape knob: 4 steps
+set 17 0.3333
+expect 17 1 Triangle
+set 17 0.6667
+expect 17 2 Saw
+set 17 1
+expect 17 3 Square
+set 17 0
+expect 17 0 Sine
+# CC1 knob steps
+set 19 0
+expect 19 0 Off
+set 19 0.5
+expect 19 1 Vib Depth
+set 19 1
+expect 19 2 Depth+Rate
+# latching buttons stay where set
+set 20 0
+set 21 0
+set 22 0
+set 23 1
+run 20
+params LATCHED
+expect 20 0 Off
+expect 21 0 Off
+expect 22 0 Off
+expect 23 1 On
+# CC behaviour with switches off
+set 4 0.5
+set 5 0.4
+set 2 0.5
+set 11 0.2
+set 14 0.2
+cc 76 127
+cc 74 127
+cc 91 127
+run 4
+params CC-SWITCHES-OFF
+expect 20 0 Off
+expect 21 0 Off
+expect 22 0 Off
+# CC1 Off
+set 19 0
+cc 1 10
+run 4
+params CC1-OFF
+# CC1 Vib Depth only
+set 19 0.5
+cc 1 10
+run 4
+params CC1-DEPTH-ONLY
+# CC1 Depth+Rate
+set 19 1
+cc 1 10
+run 4
+params CC1-DEPTH-RATE
+# switches on
+set 20 1
+set 21 1
+set 22 1
+cc 76 0
+cc 74 0
+cc 91 100
+run 4
+params CC-SWITCHES-ON
+expect 20 1 On
+expect 21 1 On
+expect 22 1 On

@@ -1,0 +1,63 @@
+# A: Voices=4, Glide=500 ms. C4 held, then G4 at ~0.5 s: G4 must start immediately (no glide), C4 keeps sounding
+set 23 0.4286
+set 7 1.0
+run 2
+mark A-C4
+on 60
+run 170
+mark A-G4
+on 67
+run 400
+off 60
+off 67
+run 200
+# B: Voices=2. notes 60, 64, 67 -> third steals oldest (60)
+set 23 0.1429
+run 2
+mark B-60
+on 60
+run 150
+mark B-64
+on 64
+run 150
+mark B-67
+on 67
+run 300
+alloff
+run 300
+# C: Voices=4 -> hold 4 notes, turn Voices down to 1 -> nothing may hang
+set 23 0.4286
+run 2
+on 60
+on 64
+on 67
+on 71
+run 200
+mark C-voices-to-1
+set 23 0
+run 400
+mark C-end
+# D: Voices=8, 8-note chord, then all notes off
+set 23 1
+run 2
+on 48
+on 52
+on 55
+on 59
+on 62
+on 65
+on 69
+on 72
+run 300
+mark D-alloff
+alloff
+run 400
+mark D-end
+# E: same note retrigger in poly + release
+on 60
+run 100
+on 60
+run 100
+off 60
+run 300
+mark E-end

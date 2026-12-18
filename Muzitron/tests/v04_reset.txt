@@ -1,0 +1,84 @@
+run 2
+# move every control away from its default
+set 0 0.9
+set 1 0.6
+set 2 0.2
+set 3 0.9
+set 4 0.1
+set 5 0.9
+set 6 0.5
+set 7 0.5
+set 8 0.7
+set 9 0.7
+set 10 0.3
+set 11 0.8
+set 12 0.8
+set 13 0.8
+set 14 0.9
+set 15 0.2
+set 16 0.8
+set 17 1
+set 18 0.9
+set 19 0
+set 20 0
+set 21 0
+set 22 0
+set 23 0.5
+params CHANGED-ALL
+show before-reset
+# press Reset TONE (P24)
+set 24 1
+run 1
+show after-Reset-TONE
+expect 0 28 PulseWidth
+expect 1 0 Sub
+expect 2 3000 Tone
+expect 3 35 Resonance
+expect 11 20 Drive
+expect 8 5 Attack
+expect 9 80 Release
+expect 18 3500 Speaker
+expect 15 -6 Output
+expect 24 0 ResetButtonOff
+expect 5 135 VibDepth-untouched
+expect 14 90 EchoMix-untouched
+expect 23 5 Voices-untouched
+expect 19 0 CC1-untouched
+# press Reset VIBRATO (P25)
+set 25 1
+run 1
+show after-Reset-VIBRATO
+expect 4 5.6 VibRate
+expect 5 60 VibDepth
+expect 17 0 VibShape-Up
+expect 6 0 VibDelay
+expect 7 0 Glide
+expect 10 100 Swell
+expect 16 2 BendRange
+expect 25 0 ResetButtonOff
+expect 14 90 EchoMix-untouched
+expect 23 5 Voices-untouched
+# press Reset ECHO (P26); change Output first
+set 15 0.9
+run 1
+set 26 1
+run 1
+show after-Reset-ECHO
+expect 12 100 EchoTime
+expect 13 25 EchoFeedback
+expect 14 20 EchoMix
+expect 15 -6 Output
+expect 26 0 ResetButtonOff
+expect 23 5 Voices-untouched
+expect 19 0 CC1-untouched
+# press Reset MIDI (P27)
+set 27 1
+run 1
+show after-Reset-MIDI
+expect 19 2 Vib Depth+Rate
+expect 20 1 Vib Rate
+expect 21 1 Tone+Drive
+expect 22 1 Echo Mix
+expect 23 1 Voices
+expect 27 0 ResetButtonOff
+params END
